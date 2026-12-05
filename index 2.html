@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAVORA — Premium Italian Restaurant in Tangier</title>
+<meta name="description" content="LAVORA is a premium Italian restaurant in Tangier, Morocco. Authentic pizza, fresh pasta, gourmet burgers and desserts. Order for delivery or pickup.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LAVORA — Taste the Art of Italian Living">
+<meta property="og:description" content="Authentic Italian flavors, crafted with passion and served with elegance. Tangier, Morocco.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23C69A62' font-family='serif'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- NAVIGATION -->
+<header class="nav" id="top">
+  <a class="logo" href="#home">LAVORA</a>
+  <nav id="mainNav" aria-label="Main">
+    <a href="#home" data-i="nav_home"></a><a href="#menu" data-i="nav_menu"></a><a href="#about" data-i="nav_about"></a>
+    <a href="#gallery" data-i="nav_gallery"></a><a href="#contact" data-i="nav_contact"></a>
+  </nav>
+  <div class="tools">
+    <select id="lang" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">AR</option></select>
+    <button id="cartBtn" class="icon" aria-label="Open cart">🛍<span id="badge">0</span></button>
+    <a class="btn sm" href="#menu" data-i="order_now"></a>
+    <button id="burger" class="icon burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+<!-- HERO -->
+<section class="hero" id="home"><div class="in">
+  <p class="kick">LAVORA · TANGIER</p>
+  <h1 data-i="h_title"></h1><p class="sub" data-i="h_sub"></p>
+  <div class="cta"><a class="btn" href="#menu" data-i="explore"></a><a class="btn ghost" href="#about" data-i="discover"></a></div>
+</div></section>
+<!-- ABOUT -->
+<section class="sec" id="about"><div class="wrap two">
+  <div class="fade"><p class="kick" data-i="a_kick"></p><h2 data-i="a_title"></h2><p class="muted" data-i="a_text"></p></div>
+  <div class="fade" id="aboutImg"></div>
+</div></section>
+<!-- MENU -->
+<section class="sec alt" id="menu"><div class="wrap">
+  <h2 data-i="m_title"></h2><div class="tabs" id="tabs" role="tablist"></div><div class="grid" id="menuGrid"></div>
+</div></section>
+<!-- OFFERS -->
+<section class="sec" id="offers"><div class="wrap">
+  <p class="kick" data-i="o_kick"></p><h2 data-i="o_title"></h2><div class="grid three" id="offerGrid"></div>
+</div></section>
+<!-- GALLERY -->
+<section class="sec alt" id="gallery"><div class="wrap"><h2 data-i="g_title"></h2><div class="gal" id="galGrid"></div></div></section>
+<!-- TESTIMONIALS -->
+<section class="sec" id="reviews"><div class="wrap"><h2 data-i="r_title"></h2><div class="grid three" id="revGrid"></div><p class="muted small" data-i="r_note"></p></div></section>
+<!-- CONTACT -->
+<section class="sec alt" id="contact"><div class="wrap two">
+  <div><h2 data-i="c_title"></h2>
+    <p><b data-i="c_addr"></b><br>Boulevard Mohammed V, Tangier, Morocco</p>
+    <p><b data-i="c_phone"></b><br><a href="tel:+212600000000" dir="ltr">+212 600 000 000</a></p>
+    <p><b data-i="c_email"></b><br><a href="mailto:contact@lavora-demo.com">contact@lavora-demo.com</a></p>
+    <p><b data-i="c_hours"></b><br><span data-i="hours_val"></span></p>
+    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Boulevard+Mohammed+V+Tangier" target="_blank" rel="noopener"><span>📍 Tangier</span><small data-i="c_map"></small></a>
+  </div>
+  <form id="cf" novalidate>
+    <label for="cn" data-i="c_name"></label><input id="cn" autocomplete="name">
+    <label for="ce" data-i="c_mail"></label><input id="ce" type="email" autocomplete="email">
+    <label for="cm" data-i="c_msg"></label><textarea id="cm" rows="4"></textarea>
+    <p class="msg" id="cmsg" role="status"></p><button class="btn" data-i="c_send"></button>
+    <p class="muted small" data-i="c_demo"></p>
+  </form>
+</div></section>
+</main>
+<!-- FOOTER -->
+<footer><div class="wrap fgrid">
+  <div><span class="logo">LAVORA</span><p class="muted" data-i="f_text"></p></div>
+  <div><a href="#menu" data-i="nav_menu"></a><br><a href="#about" data-i="nav_about"></a><br><a href="#gallery" data-i="nav_gallery"></a><br><a href="#contact" data-i="nav_contact"></a></div>
+  <div class="muted">Boulevard Mohammed V, Tangier<br><span dir="ltr">+212 600 000 000</span><br>contact@lavora-demo.com<br><span class="soc" title="Demo">IG · FB · TikTok</span></div>
+</div><p class="copy muted small"><span data-i="rights"></span> · <span data-i="demo"></span></p></footer>
+
+<!-- CART DRAWER -->
+<div class="veil" id="veil" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+  <div class="dh"><h3 data-i="cart"></h3><button class="icon" id="closeCart" aria-label="Close">✕</button></div>
+  <div class="dbody" id="cartList"></div>
+  <div class="df" id="cartFoot"></div>
+</aside>
+<!-- CHECKOUT -->
+<div class="modal" id="co" hidden role="dialog" aria-modal="true" aria-label="Checkout"><div class="mbox" id="coBox"></div></div>
+<script src="js/script.js" defer></script>
+</body></html>
